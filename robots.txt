@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://regaleriaempresarial.com.ar/sitemap.xml
